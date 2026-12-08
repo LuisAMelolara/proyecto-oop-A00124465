@@ -1,0 +1,10 @@
+# Carpetas de compilacion
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
